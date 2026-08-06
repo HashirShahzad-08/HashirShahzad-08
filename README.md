@@ -1,5 +1,5 @@
-# 💫 About Me:
-## Hi there 👋, I'm Hashir Shahzad<br><br>🎓 BS Artificial Intelligence Student at NUTECH, Pakistan<br><br>🔭 Currently building AI-powered projects<br><br>🌱 Learning Python, C++, java, SQL, Computer Vision, Mathematics for AI development<br><br>👯 Open to collaborating on beginner-friendly AI and Computer Vision projects.<br><br>💬 Ask me about Python, C++, Git, GitHub, and my AI learning journey.<br><br>⚡ Passionate about building practical AI solutions while developing strong software engineering and mathematical foundations.
+#  About Me:
+## Hi there , I'm Hashir Shahzad<br><br>🎓 BS Artificial Intelligence Student at NUTECH, Pakistan<br><br>🔭 Currently building AI-powered projects<br><br> Learning Python, C++, java, SQL, Computer Vision, Mathematics for AI development<br><br> Open to collaborating on beginner-friendly AI and Computer Vision projects.<br><br>💬 Ask me about Python, C++, Git, GitHub, and my AI learning journey.<br><br>⚡ Passionate about building practical AI solutions while developing strong software engineering and mathematical foundations.
 
 
 ## 🌐 Socials:
