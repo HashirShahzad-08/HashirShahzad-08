@@ -9,6 +9,10 @@
   </a>
 </div>
 
+<div align="center">
+  <img src="assets/terminal.svg" width="90%" alt="Terminal intro" />
+</div>
+
 ### Hi, I'm Hashir Shahzad 👋
 🎓 I'm a **BS Artificial Intelligence student at NUTECH, Islamabad** </br>
 🌱 I'm currently learning **Python, C++, Java, SQL, Computer Vision, and Mathematics for AI** </br>
@@ -48,6 +52,20 @@
   </a>
 </div>
 
+<h3 align="center">📂 Latest Projects</h3>
+
+<!--PROJECTS:START-->
+<!--PROJECTS:END-->
+
+<details>
+<summary><b>⚡ Recent GitHub Activity</b> (updates automatically)</summary>
+<br/>
+
+<!--ACTIVITY:START-->
+<!--ACTIVITY:END-->
+
+</details>
+
 <h3 align="center">📊 GitHub Stats</h3>
 
 <div align="center">
@@ -81,6 +99,16 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HashirShahzad-08/HashirShahzad-08/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HashirShahzad-08/HashirShahzad-08/output/github-snake.svg" />
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/HashirShahzad-08/HashirShahzad-08/output/github-snake.svg" width="95%" />
+  </picture>
+</div>
+
+<h3 align="center">👻 Contribution Pac-Man</h3>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HashirShahzad-08/HashirShahzad-08/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HashirShahzad-08/HashirShahzad-08/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man eating contributions" src="https://raw.githubusercontent.com/HashirShahzad-08/HashirShahzad-08/output/pacman-contribution-graph.svg" width="95%" />
   </picture>
 </div>
 
