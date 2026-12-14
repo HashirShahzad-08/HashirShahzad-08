@@ -65,7 +65,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HashirShahzad-08&bg_color=0d1117&color=7ee2a8&line=2e9e6a&point=ffffff&area=true&area_color=2e9e6a&hide_border=true&radius=8" width="95%" alt="Contribution activity graph" />
+  <img src="profile-3d-contrib/profile-night-green.svg" width="95%" alt="3D contribution graph" />
 </div>
 
 <h3 align="center">🎮 Contribution Space Shooter</h3>
