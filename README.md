@@ -46,10 +46,8 @@
 |---|---|---|---|
 | [**astrolens**](https://github.com/HashirShahzad-08/astrolens) | Here check this out!!! | JavaScript | 2 |
 | [**hisaabkitaab-ai**](https://github.com/HashirShahzad-08/hisaabkitaab-ai) | — | JavaScript | 2 |
-| [**DSA-practice**](https://github.com/HashirShahzad-08/DSA-practice) | — | C++ | 1 |
 | [**gravity-sim-cpp**](https://github.com/HashirShahzad-08/gravity-sim-cpp) | — | C++ | 1 |
-| [**logisticsShippingRates**](https://github.com/HashirShahzad-08/logisticsShippingRates) | — | Python | 0 |
-| [**DemoRepo**](https://github.com/HashirShahzad-08/DemoRepo) | — | Python | 0 |
+| [**Tic-Tac-Toe-GUI**](https://github.com/HashirShahzad-08/Tic-Tac-Toe-GUI) | Tic-Tac-Toe using python | Python | 1 |
 <!--PROJECTS:END-->
 
 <details>
