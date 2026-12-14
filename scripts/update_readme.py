@@ -14,19 +14,28 @@ def replace(text, name, content):
 
 repos = get(f"https://api.github.com/users/{USER}/repos?per_page=100&sort=pushed")
 norm = lambda n: re.sub(r"[^a-z0-9]", "", n.lower())
-# Fixed showcase order; matched loosely against repo names
-ORDER = ["astrolens", "hisaabkitaab", "gravity", "budgetbrain", "tictactoe"]
+# Fixed showcase order: (match key, display name, one-line description or None to use the repo's own)
+SHOWCASE = [
+    ("astrolens", "AstroLens",
+     "AI astronomy research assistant that answers from real NASA & SIMBAD data and shows its sources · [Live demo](https://astrolens-alhy.vercel.app)"),
+    ("hisaabkitaab", "HisaabKitaab AI",
+     "Urdu-first money app for Pakistani households: tracks spending, checks electricity bills and flags scam SMS"),
+    ("gravity", "Gravity Simulation (C++)",
+     "Real-time 3D solar-system simulation with Newtonian orbits and gravity wells, built in C++ with Raylib"),
+    ("budgetbrain", "BudgetBrain", None),
+    ("tictactoe", "Tic-Tac-Toe GUI",
+     "Python Tkinter game with Human vs Human, Human vs Computer and score tracking"),
+]
 picked = []
-for key in ORDER:
+for key, name, desc in SHOWCASE:
     for r in repos:
-        if key in norm(r["name"]) and r not in picked:
-            picked.append(r)
+        if key in norm(r["name"]) and r not in [x[0] for x in picked]:
+            picked.append((r, name, desc or r["description"]))
             break
-repos = picked
 rows = ["| Project | What it is | Language | ⭐ |", "|---|---|---|---|"]
-for r in repos:
-    desc = (r["description"] or "—").replace("|", "/")
-    rows.append(f"| [**{r['name']}**]({r['html_url']}) | {desc} | {r['language'] or '—'} | {r['stargazers_count']} |")
+for r, name, desc in picked:
+    desc = (desc or "—").replace("|", "/")
+    rows.append(f"| [**{name}**]({r['html_url']}) | {desc} | {r['language'] or '—'} | {r['stargazers_count']} |")
 projects = "\n".join(rows)
 
 icons = {"PushEvent": "⬆️", "CreateEvent": "✨", "PullRequestEvent": "🔀", "IssuesEvent": "📝",

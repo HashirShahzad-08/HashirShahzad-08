@@ -9,10 +9,6 @@
   </a>
 </div>
 
-<div align="center">
-  <img src="assets/terminal.svg" width="90%" alt="Terminal intro" />
-</div>
-
 ### Hi, I'm Hashir Shahzad 👋
 🎓 I'm a **BS Artificial Intelligence student at NUTECH, Islamabad** </br>
 🌱 I'm currently learning **Python, C++, Java, SQL, Computer Vision, and Mathematics for AI** </br>
@@ -51,7 +47,7 @@
 <!--PROJECTS:END-->
 
 <details>
-<summary><b>⚡ Recent GitHub Activity</b> (updates automatically)</summary>
+<summary><b>⚡ Recent GitHub Activity</b></summary>
 <br/>
 
 <!--ACTIVITY:START-->
@@ -86,16 +82,6 @@
 
 <div align="center">
   <img src="game.gif" width="95%" alt="GitHub contribution space shooter" />
-</div>
-
-<h3 align="center">🐍 Contribution Snake</h3>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HashirShahzad-08/HashirShahzad-08/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HashirShahzad-08/HashirShahzad-08/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/HashirShahzad-08/HashirShahzad-08/output/github-snake.svg" width="95%" />
-  </picture>
 </div>
 
 <h3 align="center">👻 Contribution Pac-Man</h3>
