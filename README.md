@@ -40,10 +40,10 @@
 <!--PROJECTS:START-->
 | Project | What it is | Language | ⭐ |
 |---|---|---|---|
-| [**astrolens**](https://github.com/HashirShahzad-08/astrolens) | Here check this out!!! | JavaScript | 2 |
-| [**hisaabkitaab-ai**](https://github.com/HashirShahzad-08/hisaabkitaab-ai) | — | JavaScript | 2 |
-| [**gravity-sim-cpp**](https://github.com/HashirShahzad-08/gravity-sim-cpp) | — | C++ | 1 |
-| [**Tic-Tac-Toe-GUI**](https://github.com/HashirShahzad-08/Tic-Tac-Toe-GUI) | Tic-Tac-Toe using python | Python | 1 |
+| [**AstroLens**](https://github.com/HashirShahzad-08/astrolens) | AI astronomy research assistant that answers from real NASA & SIMBAD data and shows its sources · [Live demo](https://astrolens-alhy.vercel.app) | JavaScript | 2 |
+| [**HisaabKitaab AI**](https://github.com/HashirShahzad-08/hisaabkitaab-ai) | Urdu-first money app for Pakistani households: tracks spending, checks electricity bills and flags scam SMS | JavaScript | 2 |
+| [**Gravity Simulation (C++)**](https://github.com/HashirShahzad-08/gravity-sim-cpp) | Real-time 3D solar-system simulation with Newtonian orbits and gravity wells, built in C++ with Raylib | C++ | 1 |
+| [**Tic-Tac-Toe GUI**](https://github.com/HashirShahzad-08/Tic-Tac-Toe-GUI) | Python Tkinter game with Human vs Human, Human vs Computer and score tracking | Python | 1 |
 <!--PROJECTS:END-->
 
 <details>
