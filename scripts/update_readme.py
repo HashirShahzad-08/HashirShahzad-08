@@ -35,8 +35,6 @@ for e in get(f"https://api.github.com/users/{USER}/events/public?per_page=50"):
         msg = f"{p.get('action', 'Opened').capitalize()} a pull request in {link}"
     elif t == "IssuesEvent":
         msg = f"{p.get('action', 'Opened').capitalize()} an issue in {link}"
-    elif t == "WatchEvent":
-        msg = f"Starred {link}"
     elif t == "ForkEvent":
         msg = f"Forked {link}"
     elif t == "ReleaseEvent":
@@ -52,7 +50,7 @@ for e in get(f"https://api.github.com/users/{USER}/events/public?per_page=50"):
         lines.append(line)
     if len(lines) == 6:
         break
-activity = "\n".join(lines) or "Nothing public yet — stay tuned! 🚀"
+activity = "\n".join(lines) or "🛠️ Building quietly — new work coming soon!"
 
 with open("README.md", encoding="utf-8") as f:
     text = f.read()
