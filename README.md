@@ -5,7 +5,7 @@
 
 <div align="center">
   <a href="https://github.com/HashirShahzad-08">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2E9E6A&center=true&vCenter=true&width=600&lines=AI+Student+%40+NUTECH%2C+Islamabad;Exploring+Computer+Vision+%26+Deep+Learning;Building+HisaabKitaab+AI;Python+%E2%80%A2+C%2B%2B+%E2%80%A2+Java+%E2%80%A2+SQL" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=2E9E6A&center=true&vCenter=true&width=600&lines=AI+Student+%40+NUTECH%2C+Islamabad;Exploring+Computer+Vision+%26+Deep+Learning;Building+Cool+Projects;Python+%E2%80%A2+C%2B%2B+%E2%80%A2+Java+%E2%80%A2+SQL" alt="Typing intro" />
   </a>
 </div>
 
@@ -17,42 +17,29 @@
 🎓 I'm a **BS Artificial Intelligence student at NUTECH, Islamabad** </br>
 🌱 I'm currently learning **Python, C++, Java, SQL, Computer Vision, and Mathematics for AI** </br>
 🫱🏽‍🫲 I'm looking to collaborate on **beginner-friendly AI and Computer Vision projects** </br>
-🔭 I'm currently building **AI-powered projects like [HisaabKitaab AI](https://github.com/HashirShahzad-08/hisaabkitaab-ai)** </br>
+🔭 I'm currently **building cool projects** </br>
 🍄 Ask me about **Python, C++, Git, GitHub, and my AI learning journey** </br>
 ⚡ I'm passionate about **practical AI solutions built on strong software engineering and math foundations** </br>
 
 <h3 align="center">🛠️ Tech Stack</h3>
 
 <div align="center">
-  <b>Languages</b><br/>
-  <img src="https://skillicons.dev/icons?i=py,cpp,java,html&theme=dark" height="48" /><br/><br/>
-  <b>AI / ML & Data</b><br/>
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv&theme=dark" height="48" />
-  <br/>
+  <img src="https://skillicons.dev/icons?i=py,cpp,java,html,tensorflow,pytorch,opencv,fastapi,react,aws,gcp,git,github,vscode,linux&perline=15&theme=dark" height="44" alt="Tech stack icons" /><br/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" height="24" />
   <img src="https://img.shields.io/badge/CUDA-000000?style=flat-square&logo=nvidia&logoColor=76B900" height="24" />
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" height="24" /><br/><br/>
-  <b>Web & Backend</b><br/>
-  <img src="https://skillicons.dev/icons?i=fastapi,react&theme=dark" height="48" /><br/><br/>
-  <b>Cloud & Databases</b><br/>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,dynamodb,postgres,mysql&theme=dark" height="48" />
-  <br/>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" height="24" />
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" height="24" /><br/><br/>
-  <b>Tools</b><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" height="48" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" height="24" />
+  <img src="https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" height="24" />
 </div>
 
-<h3 align="center">🚀 Featured Project</h3>
+<h3 align="center">🚀 Featured Projects</h3>
 
 <div align="center">
-  <a href="https://github.com/HashirShahzad-08/hisaabkitaab-ai">
-    <img src="https://github-readme-stats.shion.dev/api/pin/?username=HashirShahzad-08&repo=hisaabkitaab-ai&theme=github_dark&hide_border=true" alt="HisaabKitaab AI" />
-  </a>
+  <a href="https://github.com/HashirShahzad-08/astrolens"><img src="https://github-readme-stats.shion.dev/api/pin/?username=HashirShahzad-08&repo=astrolens&theme=github_dark&hide_border=true" alt="astrolens" /></a>
+  <a href="https://github.com/HashirShahzad-08/hisaabkitaab-ai"><img src="https://github-readme-stats.shion.dev/api/pin/?username=HashirShahzad-08&repo=hisaabkitaab-ai&theme=github_dark&hide_border=true" alt="hisaabkitaab-ai" /></a>
 </div>
 
-<h3 align="center">📂 Latest Projects</h3>
+<h3 align="center">📂 Projects</h3>
 
 <!--PROJECTS:START-->
 | Project | What it is | Language | ⭐ |

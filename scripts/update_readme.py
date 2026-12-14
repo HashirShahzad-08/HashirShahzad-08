@@ -13,7 +13,16 @@ def replace(text, name, content):
     return pat.sub(lambda m: f"{m.group(1)}\n{content}\n{m.group(2)}", text)
 
 repos = get(f"https://api.github.com/users/{USER}/repos?per_page=100&sort=pushed")
-repos = [r for r in repos if not r["fork"] and r["name"].lower() != USER.lower()][:6]
+norm = lambda n: re.sub(r"[^a-z0-9]", "", n.lower())
+# Fixed showcase order; matched loosely against repo names
+ORDER = ["astrolens", "hisaabkitaab", "gravity", "budgetbrain", "tictactoe"]
+picked = []
+for key in ORDER:
+    for r in repos:
+        if key in norm(r["name"]) and r not in picked:
+            picked.append(r)
+            break
+repos = picked
 rows = ["| Project | What it is | Language | ⭐ |", "|---|---|---|---|"]
 for r in repos:
     desc = (r["description"] or "—").replace("|", "/")
