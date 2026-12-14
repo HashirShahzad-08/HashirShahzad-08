@@ -55,6 +55,14 @@
 <h3 align="center">📂 Latest Projects</h3>
 
 <!--PROJECTS:START-->
+| Project | What it is | Language | ⭐ |
+|---|---|---|---|
+| [**astrolens**](https://github.com/HashirShahzad-08/astrolens) | Here check this out!!! | JavaScript | 2 |
+| [**hisaabkitaab-ai**](https://github.com/HashirShahzad-08/hisaabkitaab-ai) | — | JavaScript | 2 |
+| [**DSA-practice**](https://github.com/HashirShahzad-08/DSA-practice) | — | C++ | 1 |
+| [**gravity-sim-cpp**](https://github.com/HashirShahzad-08/gravity-sim-cpp) | — | C++ | 1 |
+| [**logisticsShippingRates**](https://github.com/HashirShahzad-08/logisticsShippingRates) | — | Python | 0 |
+| [**DemoRepo**](https://github.com/HashirShahzad-08/DemoRepo) | — | Python | 0 |
 <!--PROJECTS:END-->
 
 <details>
@@ -62,6 +70,12 @@
 <br/>
 
 <!--ACTIVITY:START-->
+⭐ Starred [HashirShahzad-08/astrolens](https://github.com/HashirShahzad-08/astrolens)  
+⭐ Starred [djimenezm2/ayudagente](https://github.com/djimenezm2/ayudagente)  
+⭐ Starred [ankit0183/Wifi-Hacking](https://github.com/ankit0183/Wifi-Hacking)  
+⭐ Starred [Fabien-Eme/mgame](https://github.com/Fabien-Eme/mgame)  
+⭐ Starred [Goslinuly/nasa-hackathon](https://github.com/Goslinuly/nasa-hackathon)  
+⭐ Starred [kerolosxgad/eye-of-horus](https://github.com/kerolosxgad/eye-of-horus)  
 <!--ACTIVITY:END-->
 
 </details>
