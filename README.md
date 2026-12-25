@@ -41,7 +41,7 @@
 | Project | What it is | Language | ⭐ |
 |---|---|---|---|
 | [**AstroLens**](https://github.com/HashirShahzad-08/astrolens) | AI astronomy research assistant that answers from real NASA & SIMBAD data and shows its sources · [Live demo](https://astrolens-alhy.vercel.app) | JavaScript | 2 |
-| [**HisaabKitaab AI**](https://github.com/HashirShahzad-08/hisaabkitaab-ai) | Urdu-first money app for Pakistani households: tracks spending, checks electricity bills and flags scam SMS | JavaScript | 2 |
+| [**HisaabKitaab AI**](https://github.com/HashirShahzad-08/hisaabkitaab-ai) | Urdu-first money app for Pakistani households: tracks spending, checks electricity bills and flags scam SMS | JavaScript | 3 |
 | [**Gravity Simulation (C++)**](https://github.com/HashirShahzad-08/gravity-sim-cpp) | Real-time 3D solar-system simulation with Newtonian orbits and gravity wells, built in C++ with Raylib | C++ | 1 |
 | [**Tic-Tac-Toe GUI**](https://github.com/HashirShahzad-08/Tic-Tac-Toe-GUI) | Python Tkinter game with Human vs Human, Human vs Computer and score tracking | Python | 1 |
 <!--PROJECTS:END-->
